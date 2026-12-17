@@ -1,3 +1,9 @@
+bin/*
+!bin/.gitkeep
+
+release/*
+!release/.gitkeep
+
 HELP.md
 .env
 secure.txt
@@ -16,7 +22,6 @@ build/
 .settings
 .springBeans
 .sts4-cache
-bin/
 !**/src/main/**/bin/
 !**/src/test/**/bin/
 
